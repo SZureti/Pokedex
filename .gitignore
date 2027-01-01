@@ -1,0 +1,8 @@
+node_modules
+cypress/screenshots
+cypress/videos
+__pycache__
+dist
+cypress/screenshots/
+cypress/videos/
+.DS_Store
